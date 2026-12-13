@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grainer — European Bakery & Café</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand">Grainer</a>
+    <button class="trigger" aria-label="Open menu" aria-controls="menu" aria-expanded="false"></button>
+    <nav id="links" aria-label="Main navigation">
+      <div class="slot"><a>Menu</a><a aria-hidden="true">Sunny Isles Beach</a></div>
+      <div class="slot"><a>Order</a><a aria-hidden="true">Biscayne</a></div>
+      <div class="slot"><a>About</a><a aria-hidden="true">Virginia Beach</a></div>
+      <button class="slot" aria-expanded="false">
+        <span>Locations</span><span aria-hidden="true">Back to menu</span>
+      </button>
+    </nav>
+    <a class="account" aria-label="Account">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <circle cx="12" cy="7" r="4"/>
+        <path d="M5 21v-2q0-4 4-4h6q4 0 4 4v2"/>
+      </svg>
+    </a>
+  </header>
+  <dialog id="menu" aria-label="Main menu">
+    <div class="masthead">
+      <a class="brand">Grainer</a>
+      <button class="close" autofocus aria-label="Close menu"></button>
+    </div>
+    <div class="panels">
+      <nav aria-label="Mobile">
+        <button class="forward" aria-controls="places" aria-expanded="false">
+          Locations
+          <svg aria-hidden="true" width="36" height="28" viewBox="0 0 36 28">
+            <path d="M3 14H33 M21 2L33 14L21 26" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-dasharray=".1 5.8"/>
+          </svg>
+        </button>
+      </nav>
+      <nav id="places" aria-label="Locations" inert>
+        <button class="back">Back to menu</button>
+      </nav>
+    </div>
+    <a class="signin">Sign in</a>
+  </dialog>
+  <main>
+    <section aria-label="Breakfast">
+      <h1>Warmth in every bite.</h1>
+      <div class="actions">
+        <a>Order Now</a>
+        <a>Menu</a>
+      </div>
+    </section>
+    <div class="photo">
+      <img src="breakfast.png" alt="Syrup pouring onto French toast with berries beside a cappuccino">
+    </div>
+  </main>
+</body>
+</html>
